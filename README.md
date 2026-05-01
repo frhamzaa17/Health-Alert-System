@@ -2,9 +2,9 @@
 
 Health Alert System is a browser-based health alert and environmental risk dashboard. It combines user health details, live or simulated vitals, location, weather, air quality, and map data to help surface context-aware health alerts.
 
-Live demo: https://frhamzaa17.github.io/Heatmap-main/
+Live demo: https://frhamzaa17.github.io/Health-Alert-System/
 
-Repository: https://github.com/frhamzaa17/Heatmap-main
+Repository: https://github.com/frhamzaa17/Health-Alert-System
 
 ## Preview
 
@@ -65,7 +65,7 @@ Health-Alert-System/
 Clone the repository:
 
 ```bash
-git clone https://github.com/frhamzaa17/Heatmap-main.git
+git clone https://github.com/frhamzaa17/Health-Alert-System.git
 cd Health-Alert-System
 ```
 
@@ -103,7 +103,7 @@ The project is deployed with GitHub Pages.
 Live site:
 
 ```text
-https://frhamzaa17.github.io/Heatmap-main/
+https://frhamzaa17.github.io/Health-Alert-System/
 ```
 
 ## Important Note
