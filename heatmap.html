@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Health Copilot</title>
+  <title>Personal Health</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -809,7 +809,7 @@
     }
 
     .search-box::before {
-      content: "Search Sector";
+      content: "";
       position: absolute;
       top: -18px;
       left: 12px;
@@ -1078,7 +1078,7 @@
     }
 
     .leaflet-container {
-      background: #dfe7f2;
+      background: #0f1115;
       font-family: "Rajdhani", sans-serif;
     }
 
@@ -1096,9 +1096,9 @@
 
     .leaflet-control-zoom a,
     .leaflet-bar a {
-      background: rgba(255, 255, 255, 0.96) !important;
-      color: #111 !important;
-      border-color: rgba(0, 0, 0, 0.12) !important;
+      background: rgba(18, 20, 26, 0.96) !important;
+      color: #f4f4f5 !important;
+      border-color: rgba(255, 255, 255, 0.1) !important;
     }
 
     .leaflet-popup-content-wrapper {
@@ -1236,7 +1236,7 @@
     <nav>
       <div class="brand-lockup">
         <span>Medical Command</span>
-        <strong>Health Copilot Tactical Map</strong>
+        <strong>Health Tactical Map</strong>
       </div>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -1516,9 +1516,10 @@
     document.addEventListener("DOMContentLoaded", function () {
       const map = L.map("map", { zoomControl: false }).setView([20.5937, 78.9629], 5);
       L.control.zoom({ position: "bottomright" }).addTo(map);
-      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: "&copy; OpenStreetMap contributors"
+      L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+        maxZoom: 20,
+        subdomains: "abcd",
+        attribution: "&copy; OpenStreetMap contributors &copy; CARTO"
       }).addTo(map);
 
       const apiKey = "e48ec5f8c70c0e7bfdd7bd5d3cafa210";
