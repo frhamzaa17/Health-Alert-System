@@ -1,14 +1,14 @@
-# Personal Health
+# Health Alert System
 
-Personal Health is a browser-based health alert and environmental risk dashboard. It combines user health details, live or simulated vitals, location, weather, air quality, and map data to help surface context-aware health alerts.
+Health Alert System is a browser-based health alert and environmental risk dashboard. It combines user health details, live or simulated vitals, location, weather, air quality, and map data to help surface context-aware health alerts.
 
-Live demo: https://frhamzaa17.github.io/Heatmap-main/
+Live demo: https://frhamzaa17.github.io/Health-Alert-System/
 
-Repository: https://github.com/frhamzaa17/Heatmap-main
+Repository: https://github.com/frhamzaa17/Health-Alert-System
 
 ## Preview
 
-![Personal Health home screen](images/Screenshot%202026-04-20%20001837.png)
+![Health Alert System home screen](images/Screenshot%202026-04-20%20001837.png)
 
 ![Doctor Mode tactical map](images/Screenshot%202026-04-20%20122625.png)
 
@@ -16,7 +16,7 @@ Repository: https://github.com/frhamzaa17/Heatmap-main
 
 ## Overview
 
-The project is designed as a personal health companion for monitoring how environmental conditions may affect a user's health. It supports manual health inputs, browser-based smartwatch heart-rate integration, simulated smartwatch data, and location-aware environmental analysis.
+The project is designed as a health alert companion for monitoring how environmental conditions may affect a user's health. It supports manual health inputs, browser-based smartwatch heart-rate integration, simulated smartwatch data, and location-aware environmental analysis.
 
 Users can save profile details, enter vitals, search or select a location, and receive alerts based on combinations such as low oxygen, high heart rate, poor air quality, heat sensitivity, altitude risk, stress, hydration, and respiratory conditions.
 
@@ -48,7 +48,7 @@ Users can save profile details, enter vitals, search or select a location, and r
 ## Project Structure
 
 ```text
-Heatmap-main/
+Health-Alert-System/
 |-- index.html
 |-- heatmap.html
 |-- style.css
@@ -65,8 +65,8 @@ Heatmap-main/
 Clone the repository:
 
 ```bash
-git clone https://github.com/frhamzaa17/Heatmap-main.git
-cd Heatmap-main
+git clone https://github.com/frhamzaa17/Health-Alert-System.git
+cd Health-Alert-System
 ```
 
 Open `index.html` in a browser, or run the project with a simple local server:
@@ -103,7 +103,7 @@ The project is deployed with GitHub Pages.
 Live site:
 
 ```text
-https://frhamzaa17.github.io/Heatmap-main/
+https://frhamzaa17.github.io/Health-Alert-System/
 ```
 
 ## Important Note
