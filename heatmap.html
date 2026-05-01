@@ -1229,6 +1229,275 @@
         margin-bottom: 8px;
       }
     }
+
+    /* ========== RESPONSIVE APP LAYOUT OVERRIDES ========== */
+    @media (max-width: 1120px) {
+      html,
+      body {
+        min-height: 100%;
+        height: auto;
+        overflow-x: hidden;
+        overflow-y: auto;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 10px 0 0;
+      }
+
+      header {
+        position: sticky;
+        order: 1;
+        top: 10px;
+        left: auto;
+        right: auto;
+        width: calc(100% - 20px);
+        margin: 0 auto;
+        flex: 0 0 auto;
+      }
+
+      nav {
+        min-width: 0;
+      }
+
+      .brand-lockup,
+      .nav-links,
+      .nav-links li {
+        min-width: 0;
+      }
+
+      .brand-lockup strong,
+      .brand-lockup span {
+        overflow-wrap: anywhere;
+      }
+
+      .sidebar {
+        order: 2;
+        margin-top: 0;
+      }
+
+      .search-box {
+        order: 3;
+      }
+
+      #map {
+        order: 4;
+        min-height: 440px;
+        height: 58vh;
+      }
+
+      .alerts {
+        order: 5;
+      }
+
+      footer {
+        order: 6;
+        flex: 0 0 auto;
+      }
+
+      .sidebar,
+      .alerts,
+      #map,
+      .search-box,
+      footer {
+        width: min(100% - 20px, 920px);
+        max-width: 920px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .sidebar,
+      .alerts {
+        padding: 18px;
+        overflow: visible;
+      }
+
+      .search-box {
+        position: relative;
+        inset: auto;
+        transform: none;
+        min-width: 0;
+        z-index: 20;
+      }
+
+      #suggestions {
+        z-index: 25;
+      }
+    }
+
+    @media (max-width: 720px) {
+      body {
+        gap: 10px;
+        padding-top: 8px;
+      }
+
+      header {
+        top: 8px;
+        padding: 12px;
+        border-radius: 14px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+      }
+
+      nav ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        width: 100%;
+      }
+
+      nav a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 0.68rem 0.7rem;
+        text-align: center;
+        font-size: 0.8rem;
+        white-space: normal;
+      }
+
+      .brand-lockup span {
+        font-size: 0.62rem;
+        letter-spacing: 0.16em;
+      }
+
+      .brand-lockup strong {
+        font-size: 0.9rem;
+        line-height: 1.35;
+      }
+
+      .sidebar,
+      .alerts,
+      #map,
+      .search-box,
+      footer {
+        width: calc(100% - 16px);
+      }
+
+      .sidebar,
+      .alerts {
+        padding: 16px;
+        border-radius: 16px;
+      }
+
+      .sidebar h2,
+      .alerts h3 {
+        font-size: 1rem;
+        line-height: 1.35;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea,
+      .search-box input {
+        min-height: 44px;
+        font-size: 1rem;
+      }
+
+      .btn-submit {
+        min-height: 44px;
+        white-space: normal;
+        line-height: 1.2;
+      }
+
+      .risk-overview {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .risk-badge {
+        width: 100%;
+      }
+
+      .health-summary,
+      .mini-grid,
+      .snapshot-grid,
+      .action-row {
+        grid-template-columns: 1fr;
+      }
+
+      .summary-chip,
+      .snapshot-card,
+      .panel-card,
+      .advice-panel {
+        border-radius: 12px;
+      }
+
+      #map {
+        min-height: 380px;
+        height: 52vh;
+        border-radius: 16px;
+      }
+
+      .leaflet-control-attribution {
+        max-width: 72vw;
+        white-space: normal;
+        line-height: 1.25;
+      }
+
+      .popup-content {
+        min-width: 0;
+        max-width: 72vw;
+      }
+
+      footer {
+        padding: 12px 10px;
+        font-size: 0.78rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header,
+      .sidebar,
+      .alerts,
+      #map,
+      .search-box,
+      footer {
+        width: calc(100% - 12px);
+      }
+
+      header {
+        padding: 10px;
+      }
+
+      nav ul {
+        grid-template-columns: 1fr;
+      }
+
+      nav a {
+        min-height: 40px;
+      }
+
+      .sidebar,
+      .alerts {
+        padding: 14px;
+      }
+
+      .section-note,
+      .helper-note,
+      .compact-list,
+      .advice-list,
+      .trace-item span,
+      .timeline-item span {
+        font-size: 0.8rem;
+      }
+
+      .form-group {
+        margin-bottom: 12px;
+      }
+
+      #map {
+        min-height: 340px;
+        height: 48vh;
+      }
+    }
   </style>
 </head>
 <body>
